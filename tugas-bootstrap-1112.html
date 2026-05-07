@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>tugas-bootstrap-1234</title>
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* BODY */
+
+body{
+    background-color:#f4f4f4;
+    font-family:Arial, sans-serif;
+}
+
+/* HERO SECTION */
+
+.hero{
+
+    /* GANTI DENGAN NAMA GAMBAR KAMU */
+
+    background-image: url('MIS.jpeg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 500px;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* EFEK GELAP */
+
+.overlay{
+
+    background: rgba(0,0,0,0.6);
+
+    width: 100%;
+    height: 100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+/* CARD HOVER */
+
+.card:hover{
+
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#212529;
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+⚽ Ticket Bola
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">
+Home
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+Pertandingan
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+Tiket
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+Kontak
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1 class="display-2 fw-bold">
+PSS Sleman vs PSIS Semarang
+</h1>
+
+<p class="fs-3">
+3 Mei 2026 • 15.00 WIB
+</p>
+
+<p class="fs-4">
+📍 Stadion Maguwoharjo
+</p>
+
+<button class="btn btn-success btn-lg mt-3"
+onclick="pesanSekarang()">
+
+Pesan Sekarang
+
+</button>
+
+</div>
+
+</section>
+
+<!-- DETAIL -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+Detail Pertandingan
+</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-8">
+
+<div class="card shadow">
+
+<div class="card-body text-center">
+
+<h3>
+🔥 Super Big Match Liga Indonesia
+</h3>
+
+<p class="mt-3">
+Dukung tim favoritmu secara langsung
+di Stadion Maguwoharjo.
+</p>
+
+<p>
+Nikmati atmosfer pertandingan yang seru
+bersama ribuan supporter lainnya.
+</p>
+
+<button class="btn btn-success"
+onclick="pesanSekarang()">
+
+Pesan Tiket
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- KATEGORI TIKET -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+Kategori Tiket
+</h2>
+
+<div class="row g-4">
+
+<!-- Tiket Anak -->
+
+<div class="col-md-4">
+
+<div class="card text-center shadow">
+
+<div class="card-header bg-success text-white">
+Tiket Anak
+</div>
+
+<div class="card-body">
+
+<h3>Rp25.000</h3>
+
+<p>Khusus Anak-anak</p>
+
+<button class="btn btn-success w-100"
+onclick="pilihTiket('Tiket Anak - Rp25.000')">
+
+Pilih
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Tribun Utara -->
+
+<div class="col-md-4">
+
+<div class="card text-center shadow">
+
+<div class="card-header bg-primary text-white">
+Tribun Utara
+</div>
+
+<div class="card-body">
+
+<h3>Rp50.000</h3>
+
+<p>Area Supporter Utara</p>
+
+<button class="btn btn-primary w-100"
+onclick="pilihTiket('Tribun Utara - Rp50.000')">
+
+Pilih
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Tribun Timur -->
+
+<div class="col-md-4">
+
+<div class="card text-center shadow">
+
+<div class="card-header bg-info text-white">
+Tribun Timur
+</div>
+
+<div class="card-body">
+
+<h3>Rp70.000</h3>
+
+<p>View Tengah Lapangan</p>
+
+<button class="btn btn-info text-white w-100"
+onclick="pilihTiket('Tribun Timur - Rp70.000')">
+
+Pilih
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Tribun Barat -->
+
+<div class="col-md-6">
+
+<div class="card text-center shadow">
+
+<div class="card-header bg-warning text-dark">
+Tribun Barat
+</div>
+
+<div class="card-body">
+
+<h3>Rp80.000</h3>
+
+<p>Tempat Duduk Nyaman</p>
+
+<button class="btn btn-warning w-100"
+onclick="pilihTiket('Tribun Barat - Rp80.000')">
+
+Pilih
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- VIP -->
+
+<div class="col-md-6">
+
+<div class="card text-center shadow">
+
+<div class="card-header bg-danger text-white">
+VIP Tengah
+</div>
+
+<div class="card-body">
+
+<h3>Rp150.000</h3>
+
+<p>Area Eksklusif Tengah</p>
+
+<button class="btn btn-danger w-100"
+onclick="pilihTiket('VIP Tengah - Rp150.000')">
+
+Pilih
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- TESTIMONI -->
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">
+Testimoni Supporter
+</h2>
+
+<div class="card shadow p-4 text-center">
+
+<p class="fs-5">
+"Pesan tiket jadi cepat dan mudah!"
+</p>
+
+<h5>
+- Bimo, Supporter PSS Sleman
+</h5>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Ticket Bola Indonesia
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function pesanSekarang(){
+
+    alert("Silakan pilih kategori tiket!");
+
+}
+
+function pilihTiket(tiket){
+
+    alert("Kamu memilih " + tiket);
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
